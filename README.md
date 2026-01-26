@@ -2,4 +2,4 @@
 
 Laravel | Coffee | A Working Brain
 
-&copy; 2022
+&copy; 2026
